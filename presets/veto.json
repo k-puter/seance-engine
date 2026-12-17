@@ -1,0 +1,53 @@
+{
+  "dur": 12,
+  "voices": [
+    {
+      "source": "temps",
+      "detrend": "cum",
+      "carrier": 98,
+      "sweep": 0,
+      "modidx": 0,
+      "modratio": 1,
+      "mode": "am",
+      "drive": 1,
+      "level": 0.45
+    },
+    {
+      "source": "temps",
+      "detrend": "cum",
+      "carrier": 196,
+      "sweep": 0,
+      "modidx": 0,
+      "modratio": 1,
+      "mode": "am",
+      "drive": 1,
+      "level": 0.3
+    },
+    {
+      "source": "temps",
+      "detrend": "cool",
+      "smoothDiv": 400,
+      "shape": 2,
+      "carrier": 880,
+      "sweep": 0,
+      "modidx": 0,
+      "modratio": 1,
+      "mode": "am",
+      "drive": 1,
+      "level": 0.3
+    },
+    {
+      "source": "temps",
+      "detrend": "cool",
+      "smoothDiv": 400,
+      "shape": 2,
+      "carrier": 1318,
+      "sweep": 0,
+      "modidx": 0,
+      "modratio": 1,
+      "mode": "am",
+      "drive": 1,
+      "level": 0.25
+    }
+  ]
+}

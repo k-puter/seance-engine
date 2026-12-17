@@ -1,0 +1,119 @@
+{
+  "dur": 12,
+  "voices": [
+    {
+      "source": "temps",
+      "detrend": "cum",
+      "carrier": 98,
+      "sweep": 0,
+      "modidx": 0,
+      "modratio": 1,
+      "mode": "am",
+      "drive": 1,
+      "level": 0.45
+    },
+    {
+      "source": "temps",
+      "detrend": "cum",
+      "carrier": 147,
+      "sweep": 0,
+      "modidx": 0,
+      "modratio": 1,
+      "mode": "am",
+      "drive": 1,
+      "level": 0.3
+    },
+    {
+      "source": "temps",
+      "detrend": "cum",
+      "carrier": 196,
+      "sweep": 0,
+      "modidx": 0,
+      "modratio": 1,
+      "mode": "am",
+      "drive": 1,
+      "level": 0.28
+    },
+    {
+      "source": "temps",
+      "detrend": "cum",
+      "carrier": 392,
+      "sweep": 0,
+      "modidx": 0,
+      "modratio": 1,
+      "mode": "am",
+      "drive": 1,
+      "level": 0.22
+    },
+    {
+      "source": "temps",
+      "detrend": "cum",
+      "carrier": 300,
+      "sweep": 500,
+      "modidx": 0,
+      "modratio": 1,
+      "mode": "am",
+      "drive": 1,
+      "level": 0.42
+    },
+    {
+      "source": "load",
+      "detrend": "none",
+      "carrier": 1567,
+      "sweep": 0,
+      "modidx": 0,
+      "modratio": 1,
+      "mode": "am",
+      "drive": 1,
+      "level": 0.28
+    },
+    {
+      "source": "load",
+      "detrend": "global",
+      "carrier": 1567,
+      "sweep": 300,
+      "modidx": 3,
+      "modratio": 0.25,
+      "mode": "fm",
+      "drive": 1.1,
+      "level": 0.35
+    },
+    {
+      "source": "load",
+      "detrend": "global",
+      "carrier": 588,
+      "sweep": 100,
+      "modidx": 1.2,
+      "modratio": 0.5,
+      "mode": "both",
+      "drive": 1,
+      "level": 0.3
+    },
+    {
+      "source": "temps",
+      "detrend": "cool",
+      "smoothDiv": 800,
+      "shape": 2,
+      "carrier": 1174,
+      "sweep": 0,
+      "modidx": 0,
+      "modratio": 1,
+      "mode": "am",
+      "drive": 1,
+      "level": 0.3
+    },
+    {
+      "source": "temps",
+      "detrend": "cool",
+      "smoothDiv": 800,
+      "shape": 2,
+      "carrier": 1760,
+      "sweep": 0,
+      "modidx": 0,
+      "modratio": 1,
+      "mode": "am",
+      "drive": 1,
+      "level": 0.22
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "dur": 12,
+  "voices": [
+    {
+      "source": "temps",
+      "detrend": "cum",
+      "carrier": 110,
+      "sweep": 0,
+      "modidx": 2.5,
+      "modratio": 0.5,
+      "mode": "fm",
+      "drive": 1.2,
+      "level": 0.5
+    },
+    {
+      "source": "temps",
+      "detrend": "cum",
+      "carrier": 220,
+      "sweep": 0,
+      "modidx": 1.0,
+      "modratio": 1.5,
+      "mode": "fm",
+      "drive": 1.0,
+      "level": 0.35
+    },
+    {
+      "source": "temps",
+      "detrend": "cum",
+      "carrier": 440,
+      "sweep": 0,
+      "modidx": 0.4,
+      "modratio": 3.0,
+      "mode": "fm",
+      "drive": 0.9,
+      "level": 0.2
+    }
+  ]
+}
